@@ -1643,6 +1643,14 @@
     "featured": false
   },
   {
+    "name": "AI Spokesperson Script Timer",
+    "url": "https://www.spokesx.com/tools/ai-spokesperson-script-timer",
+    "description": "Estimate 15s to 60s video script speaking time at 130 to 170 WPM, load hook-proof-CTA templates, and copy a pre-publish Markdown brief.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
