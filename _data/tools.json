@@ -2586,6 +2586,14 @@
     "featured": false
   },
   {
+    "name": "Video Transcript & SRT to WebVTT Converter",
+    "url": "https://www.spokesx.com/tools/video-transcript-srt-vtt-converter",
+    "description": "Convert SRT and WebVTT subtitles bidirectionally, shift timestamps, extract indexable HTML5 video transcripts, and plan WCAG 2.2 audio description gaps locally in your browser.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
